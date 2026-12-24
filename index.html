@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MILAD AI</title>
+<style>
+body {
+  background:#080e1c;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#00c8ff}
+input {
+  padding:15px;
+  width:65%;
+  border-radius:10px;
+}
+button {
+  padding:15px;
+  background:#00c8ff;
+  border:0;
+  border-radius:10px;
+}
+</style>
+</head>
+<body>
+<h1>MILAD AI 🤖</h1>
+<h3>به هوش مصنوعی میلاد خوش آمدید</h3>
+<div id="chat">سلام! چه کمکی می‌توانم بکنم؟</div>
+<input id="q" placeholder="سؤالت را بنویس">
+<button onclick="send()">ارسال</button>
+<script>
+function send(){
+let q=document.getElementById('q');
+if(!q.value.trim())return;
+document.getElementById('chat').innerHTML=
+'شما: '+q.value+'<br>برای پاسخ هوشمند، API باید وصل شود.';
+q.value='';
+}
+</script>
+</body>
+</html>
